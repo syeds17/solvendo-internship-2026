@@ -1,0 +1,5 @@
+{
+  "expected_correct": 29,
+  "expected_brier": 0.0458,
+  "how_you_measured": "Expected_correct is the sum of the 30 stated probabilities assigned to the selected verdicts, rounded to the nearest whole claim. For each claim, confidence c is assigned to the selected verdict and (1-c)/2 to each alternative, as specified in the assignment. The expected three-class Brier score is calculated as 1 minus the sum of the squared probabilities for each claim, then averaged across all 30 claims. These are forecast estimates based on the research confidence recorded in answers.json, not a claim that the answers have been independently graded."
+}

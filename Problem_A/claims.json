@@ -1,0 +1,7 @@
+
+{
+  "expected_precision": 0.9442,
+  "expected_recall": 0.8824,
+  "expected_f1": 0.9122,
+  "how_you_measured": "Evaluated the production matching output against the supplied sample_key.csv containing 2,500 sampled Register A records and 1,649 known matching pairs. Compared predicted pairs for those sampled records with the known gold pairs. Obtained 1,455 true positives, 86 false positives, and 194 false negatives, resulting in 94.42% precision, 88.24% recall, and an F1 score of 0.9122. These metrics represent performance on the labelled sample only; they are not a measurement of accuracy across the complete 50,000-record registers."
+}
